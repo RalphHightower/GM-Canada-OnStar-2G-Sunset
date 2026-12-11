@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/RalphHightower/GM-Canada-OnStar-2G-Sunset/compare/v1.0.2...v1.0.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **build:** fix permissions ([#352](https://github.com/RalphHightower/GM-Canada-OnStar-2G-Sunset/issues/352)) ([2247c43](https://github.com/RalphHightower/GM-Canada-OnStar-2G-Sunset/commit/2247c43e0d97c8a757bc7ce71e7be19945621418))
+* **info:** fix stats ([#334](https://github.com/RalphHightower/GM-Canada-OnStar-2G-Sunset/issues/334)) ([70304b5](https://github.com/RalphHightower/GM-Canada-OnStar-2G-Sunset/commit/70304b569e6230391ddcfd4a9aada19bbb0869ac))
+
 ## [1.0.2](https://github.com/RalphHightower/GM-Canada-OnStar-2G-Sunset/compare/v1.0.1...v1.0.2) (2023-07-13)
 
 
